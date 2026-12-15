@@ -1,105 +1,105 @@
-﻿ID,Work Item Type,Title,Test Step,Step Action,Step Expected,Priority,Tags
-,Test Case,"CT01 - Criar jornada com várias empresas, cada uma com seus próprios itens",,,,1,6436; CT01; Positivo; Prioridade Alta; RN2; AC3; AC8
+﻿ID,Work Item Type,Title,Test Step,Step Action,Step Expected,Area Path,Assigned To,State,Priority,Tags
+,Test Case,"CT01 - Criar jornada com várias empresas, cada uma com seus próprios itens",,,,RH,Bruna Moro,Design,1,6436; CT01; Positivo; Prioridade Alta; RN2; AC3; AC8
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que as Empresas A e B têm um Centro de Custo chamado ""Comercial""",,,
-,,,3,"Quando crio a Jornada Personalizada ""JP-Multi"" com as Empresas A e B",,,
-,,,4,"E na Empresa A escolho a Unidade ""U-A1"" e o Centro de Custo ""Comercial (A)""",,,
-,,,5,"E na Empresa B escolho o Cargo ""Analista (B)""",,,
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que as Empresas A e B têm um Centro de Custo chamado ""Comercial""",,,,,,
+,,,3,"Quando crio a Jornada Personalizada ""JP-Multi"" com as Empresas A e B",,,,,,
+,,,4,"E na Empresa A escolho a Unidade ""U-A1"" e o Centro de Custo ""Comercial (A)""",,,,,,
+,,,5,"E na Empresa B escolho o Cargo ""Analista (B)""",,,,,,
 ,,,6,E abro a lista de Centros de Custo,"Então cada ""Comercial"" aparece identificado pela sua empresa
-E nenhum item da Empresa C é oferecido",,
+E nenhum item da Empresa C é oferecido",,,,,
 ,,,7,"Quando concluo o passo ""Dados básicos"" e reabro a jornada","Então existe uma só jornada com ""U-A1"" e ""Comercial (A)"" na Empresa A e ""Analista (B)"" na Empresa B
-E o Centro de Custo ""Comercial (B)"" não faz parte da jornada",,
-,Test Case,"CT02 - Recebimento com empresas escolhidas uma a uma: campo sem item vale ""Todas"" na empresa",,,,1,6436; CT02; Positivo; Prioridade Alta; RN2; RN4; AC4; AC7; Resposta 1
+E o Centro de Custo ""Comercial (B)"" não faz parte da jornada",,,,,
+,Test Case,"CT02 - Recebimento com empresas escolhidas uma a uma: campo sem item vale ""Todas"" na empresa",,,,RH,Bruna Moro,Design,1,6436; CT02; Positivo; Prioridade Alta; RN2; RN4; AC4; AC7; Resposta 1
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que a jornada ""JP-AB"" está Ativa com a Empresa A com o Centro de Custo ""Comercial (A)"" e a Empresa B sem Centro de Custo",,,
-,,,3,"Quando cadastro um colaborador da Empresa B com o Centro de Custo ""TI (B)""","Então o colaborador recebe a ""JP-AB""",,
-,,,4,"Quando cadastro um colaborador da Empresa A com o Centro de Custo ""Financeiro (A)""","Então o colaborador não recebe a ""JP-AB""",,
-,,,5,Quando cadastro um colaborador da Empresa C,"Então o colaborador não recebe a ""JP-AB""",,
-,Test Case,"CT03 - Empresa em ""Todas"" com itens de empresas diferentes",,,,1,6436; CT03; Positivo; Prioridade Alta; RN2; AC5; AC8
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que a jornada ""JP-AB"" está Ativa com a Empresa A com o Centro de Custo ""Comercial (A)"" e a Empresa B sem Centro de Custo",,,,,,
+,,,3,"Quando cadastro um colaborador da Empresa B com o Centro de Custo ""TI (B)""","Então o colaborador recebe a ""JP-AB""",,,,,
+,,,4,"Quando cadastro um colaborador da Empresa A com o Centro de Custo ""Financeiro (A)""","Então o colaborador não recebe a ""JP-AB""",,,,,
+,,,5,Quando cadastro um colaborador da Empresa C,"Então o colaborador não recebe a ""JP-AB""",,,,,
+,Test Case,"CT03 - Empresa em ""Todas"" com itens de empresas diferentes",,,,RH,Bruna Moro,Design,1,6436; CT03; Positivo; Prioridade Alta; RN2; AC5; AC8
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que não existe jornada Ativa com Empresa em ""Todas"" e os Centros de Custo ""Comercial (A)"" e ""TI (B)""",,,
-,,,3,"Quando crio e ativo a jornada ""JP-Todas"" com Empresa em ""Todas"" e os Centros de Custo ""Comercial (A)"" e ""TI (B)""",,,
-,,,4,"E cadastro um colaborador da Empresa A com o Centro de Custo ""Comercial (A)""",,,
-,,,5,"E cadastro um colaborador da Empresa B com o Centro de Custo ""TI (B)""","Então os dois colaboradores recebem a ""JP-Todas""",,
-,,,6,"Quando cadastro um colaborador da Empresa A com o Centro de Custo ""Financeiro (A)""","Então o colaborador não recebe a ""JP-Todas""",,
-,Test Case,CT04 - Retirar uma empresa remove os itens dela e avisa o Administrador,,,,1,6436; CT04; Estado; Prioridade Alta; RN5; AC9
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que não existe jornada Ativa com Empresa em ""Todas"" e os Centros de Custo ""Comercial (A)"" e ""TI (B)""",,,,,,
+,,,3,"Quando crio e ativo a jornada ""JP-Todas"" com Empresa em ""Todas"" e os Centros de Custo ""Comercial (A)"" e ""TI (B)""",,,,,,
+,,,4,"E cadastro um colaborador da Empresa A com o Centro de Custo ""Comercial (A)""",,,,,,
+,,,5,"E cadastro um colaborador da Empresa B com o Centro de Custo ""TI (B)""","Então os dois colaboradores recebem a ""JP-Todas""",,,,,
+,,,6,"Quando cadastro um colaborador da Empresa A com o Centro de Custo ""Financeiro (A)""","Então o colaborador não recebe a ""JP-Todas""",,,,,
+,Test Case,CT04 - Retirar uma empresa remove os itens dela e avisa o Administrador,,,,RH,Bruna Moro,Design,1,6436; CT04; Estado; Prioridade Alta; RN5; AC9
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que estou criando uma jornada com a Empresa A e o Centro de Custo ""Comercial (A)""",,,
-,,,3,"E com a Empresa B, o Centro de Custo ""TI (B)"" e o Cargo ""Analista (B)""",,,
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que estou criando uma jornada com a Empresa A e o Centro de Custo ""Comercial (A)""",,,,,,
+,,,3,"E com a Empresa B, o Centro de Custo ""TI (B)"" e o Cargo ""Analista (B)""",,,,,,
 ,,,4,Quando retiro a Empresa B da abrangência,"Então os itens ""TI (B)"" e ""Analista (B)"" são removidos automaticamente
 E o sistema avisa o Administrador listando os itens removidos
-E o Centro de Custo ""Comercial (A)"" é mantido",,
-,Test Case,"CT05 - Todos os campos em ""Todas"" são bloqueados na criação e na duplicação",,,,1,6436; CT05; Negativo; Prioridade Alta; RN6; RN8; AC10; AC11; AC17
+E o Centro de Custo ""Comercial (A)"" é mantido",,,,,
+,Test Case,"CT05 - Todos os campos em ""Todas"" são bloqueados na criação e na duplicação",,,,RH,Bruna Moro,Design,1,6436; CT05; Negativo; Prioridade Alta; RN6; RN8; AC10; AC11; AC17
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,Dado que estou criando uma Jornada Personalizada,,,
-,,,3,"Quando deixo todos os campos de abrangência em ""Todas""",,,
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,Dado que estou criando uma Jornada Personalizada,,,,,,
+,,,3,"Quando deixo todos os campos de abrangência em ""Todas""",,,,,,
 ,,,4,"E concluo o passo ""Dados básicos""","Então a jornada não avança
-E o sistema informa que todos os campos estão em ""Todas"" e que nesse caso vale a Jornada Padrão",,
-,,,5,Quando duplico a Jornada Padrão com um nome novo sem alterar a abrangência,,,
-,,,6,E confirmo a duplicação,Então a duplicação é bloqueada com o mesmo motivo,,
-,Test Case,"CT06 - Abrangência igual à de uma Ativa é bloqueada, e a diferença de um item é permitida",,,,1,6436; CT06; Negativo; Prioridade Alta; RN6; AC10; AC14; AC15; AC17
+E o sistema informa que todos os campos estão em ""Todas"" e que nesse caso vale a Jornada Padrão",,,,,
+,,,5,Quando duplico a Jornada Padrão com um nome novo sem alterar a abrangência,,,,,,
+,,,6,E confirmo a duplicação,Então a duplicação é bloqueada com o mesmo motivo,,,,,
+,Test Case,"CT06 - Abrangência igual à de uma Ativa é bloqueada, e a diferença de um item é permitida",,,,RH,Bruna Moro,Design,1,6436; CT06; Negativo; Prioridade Alta; RN6; AC10; AC14; AC15; AC17
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que existe a jornada ""JP-Base"" Ativa com as Empresas A e B e os Centros de Custo ""Comercial (A)"" e ""Financeiro (A)""",,,
-,,,3,"Quando crio a jornada ""JP-Nova"" escolhendo a Empresa B antes da A",,,
-,,,4,"E escolho ""Financeiro (A)"" antes de ""Comercial (A)""",,,
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que existe a jornada ""JP-Base"" Ativa com as Empresas A e B e os Centros de Custo ""Comercial (A)"" e ""Financeiro (A)""",,,,,,
+,,,3,"Quando crio a jornada ""JP-Nova"" escolhendo a Empresa B antes da A",,,,,,
+,,,4,"E escolho ""Financeiro (A)"" antes de ""Comercial (A)""",,,,,,
 ,,,5,"E concluo o passo ""Dados básicos""","Então a jornada não avança
-E o sistema informa que já existe a jornada ""JP-Base"" com a mesma abrangência",,
-,,,6,"Quando acrescento o Cargo ""Analista (B)""",,,
-,,,7,"E concluo o passo ""Dados básicos"" de novo",Então a jornada avança para o próximo passo,,
-,Test Case,CT07 - Nome único entre as jornadas Ativas,,,,1,6436; CT07; Negativo; Prioridade Alta; RN6; AC12; AC13; AC17
+E o sistema informa que já existe a jornada ""JP-Base"" com a mesma abrangência",,,,,
+,,,6,"Quando acrescento o Cargo ""Analista (B)""",,,,,,
+,,,7,"E concluo o passo ""Dados básicos"" de novo",Então a jornada avança para o próximo passo,,,,,
+,Test Case,CT07 - Nome único entre as jornadas Ativas,,,,RH,Bruna Moro,Design,1,6436; CT07; Negativo; Prioridade Alta; RN6; AC12; AC13; AC17
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que existe a jornada Ativa ""Integração Comercial""",,,
-,,,3,"E existe a jornada Inativa ""Jornada TI"" sem jornada Ativa com esse nome",,,
-,,,4,"Quando crio uma jornada com o nome "" integracao COMERCIAL "" e abrangência única",,,
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que existe a jornada Ativa ""Integração Comercial""",,,,,,
+,,,3,"E existe a jornada Inativa ""Jornada TI"" sem jornada Ativa com esse nome",,,,,,
+,,,4,"Quando crio uma jornada com o nome "" integracao COMERCIAL "" e abrangência única",,,,,,
 ,,,5,"E concluo o passo ""Dados básicos""","Então a jornada não avança
-E o sistema informa que já existe uma jornada com este nome",,
-,,,6,"Quando troco o nome para ""Jornada TI""",,,
-,,,7,"E concluo o passo ""Dados básicos"" de novo","Então a jornada avança, porque a ""Jornada TI"" existente está Inativa",,
-,Test Case,CT08 - Duplicar uma Inativa compara só com Ativas e a ativação valida de novo,,,,1,6436; CT08; Estado; Prioridade Alta; RN6; RN8; AC11; AC13; AC18; AC20
+E o sistema informa que já existe uma jornada com este nome",,,,,
+,,,6,"Quando troco o nome para ""Jornada TI""",,,,,,
+,,,7,"E concluo o passo ""Dados básicos"" de novo","Então a jornada avança, porque a ""Jornada TI"" existente está Inativa",,,,,
+,Test Case,CT08 - Duplicar uma Inativa compara só com Ativas e a ativação valida de novo,,,,RH,Bruna Moro,Design,1,6436; CT08; Estado; Prioridade Alta; RN6; RN8; AC11; AC13; AC18; AC20
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que existe a jornada ""JP-TI"" Inativa com a Empresa B e o Cargo ""Analista (B)""",,,
-,,,3,E não existe jornada Ativa com esse nome ou essa abrangência,,,
-,,,4,"Quando escolho ""Duplicar"" na ""JP-TI""","Então a tela pede Nome, Prazo e Abrangência já preenchidos com os da ""JP-TI""",,
-,,,5,"Quando informo o nome ""JP-TI 2"", mantenho a abrangência e confirmo","Então a ""JP-TI 2"" é criada Inativa, como Personalizada e sem etiqueta",,
-,,,6,"Quando ativo a ""JP-TI 2""","Então a ""JP-TI 2"" fica Ativa",,
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que existe a jornada ""JP-TI"" Inativa com a Empresa B e o Cargo ""Analista (B)""",,,,,,
+,,,3,E não existe jornada Ativa com esse nome ou essa abrangência,,,,,,
+,,,4,"Quando escolho ""Duplicar"" na ""JP-TI""","Então a tela pede Nome, Prazo e Abrangência já preenchidos com os da ""JP-TI""",,,,,
+,,,5,"Quando informo o nome ""JP-TI 2"", mantenho a abrangência e confirmo","Então a ""JP-TI 2"" é criada Inativa, como Personalizada e sem etiqueta",,,,,
+,,,6,"Quando ativo a ""JP-TI 2""","Então a ""JP-TI 2"" fica Ativa",,,,,
 ,,,7,"Quando tento ativar a ""JP-TI""","Então a ""JP-TI"" continua Inativa
-E o sistema informa que já existe a jornada ""JP-TI 2"" com a mesma abrangência",,
-,Test Case,"CT09 - Duplicação copia a configuração, sem colaboradores, dados deles nem a pesquisa",,,,1,6436; CT09; Positivo; Prioridade Alta; RN8; AC19; depende-7055
+E o sistema informa que já existe a jornada ""JP-TI 2"" com a mesma abrangência",,,,,
+,Test Case,"CT09 - Duplicação copia a configuração, sem colaboradores, dados deles nem a pesquisa",,,,RH,Bruna Moro,Design,1,6436; CT09; Positivo; Prioridade Alta; RN8; AC19; depende-7055
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que a jornada ""JP-Origem"" Ativa tem etapas e itens com título, link, instruções e anexos",,,
-,,,3,"E tem ordem, visibilidade, conteúdo, notificações e demais dados básicos preenchidos",,,
-,,,4,"E tem colaboradores com progresso, itens concluídos, conclusões, pesquisas respondidas e histórico de versões",,,
-,,,5,E tem uma Pesquisa de Experiência vinculada,,,
-,,,6,"Quando duplico a ""JP-Origem"" com o nome ""JP-Cópia"" e uma abrangência não usada por nenhuma jornada Ativa",,,
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que a jornada ""JP-Origem"" Ativa tem etapas e itens com título, link, instruções e anexos",,,,,,
+,,,3,"E tem ordem, visibilidade, conteúdo, notificações e demais dados básicos preenchidos",,,,,,
+,,,4,"E tem colaboradores com progresso, itens concluídos, conclusões, pesquisas respondidas e histórico de versões",,,,,,
+,,,5,E tem uma Pesquisa de Experiência vinculada,,,,,,
+,,,6,"Quando duplico a ""JP-Origem"" com o nome ""JP-Cópia"" e uma abrangência não usada por nenhuma jornada Ativa",,,,,,
 ,,,7,"E comparo a ""JP-Cópia"" com a ""JP-Origem""","Então etapas, itens, anexos, ordem, visibilidade, conteúdo, notificações e demais dados básicos são iguais aos da origem
 E nome, prazo e abrangência são os informados na duplicação
 E a ""JP-Cópia"" não tem colaboradores, progresso, conclusões, respostas nem histórico de versões
 E a ""JP-Cópia"" não tem pesquisa vinculada
-E a ""JP-Origem"" continua com a sua pesquisa",,
-,Test Case,"CT10 - Vence a jornada com mais critérios, e não a de campo mais específico nem a mais recente",,,,1,6436; CT10; Positivo; Prioridade Alta; RN7; AC16; Resposta 8; Bug 2985
+E a ""JP-Origem"" continua com a sua pesquisa",,,,,
+,Test Case,"CT10 - Vence a jornada com mais critérios, e não a de campo mais específico nem a mais recente",,,,RH,Bruna Moro,Design,1,6436; CT10; Positivo; Prioridade Alta; RN7; AC16; Resposta 8; Bug 2985
 ,,,1,"Dado que estou logado como Administrador do Módulo Onboarding
 E a massa de dados de referência do card 6436 está cadastrada
-E a ""Jornada Onboarding Padrão"" está Ativa",,,
-,,,2,"Dado que a jornada ""J2"" foi criada e ativada com a Empresa A, a Unidade ""U-A1"" e o Centro de Custo ""Comercial (A)"" (3 critérios)",,,
-,,,3,"E depois a jornada ""J1"" foi criada e ativada com a Empresa A e os Cargos ""Analista (A)"" e ""Gerente (A)"" (2 critérios)",,,
-,,,4,E não existe outra Jornada Personalizada aplicável,,,
+E a ""Jornada Onboarding Padrão"" está Ativa",,,,,,
+,,,2,"Dado que a jornada ""J2"" foi criada e ativada com a Empresa A, a Unidade ""U-A1"" e o Centro de Custo ""Comercial (A)"" (3 critérios)",,,,,,
+,,,3,"E depois a jornada ""J1"" foi criada e ativada com a Empresa A e os Cargos ""Analista (A)"" e ""Gerente (A)"" (2 critérios)",,,,,,
+,,,4,E não existe outra Jornada Personalizada aplicável,,,,,,
 ,,,5,"Quando cadastro um colaborador da Empresa A, Unidade ""U-A1"", Centro de Custo ""Comercial (A)"" e Cargo ""Analista (A)""","Então o colaborador recebe a ""J2""
-E não recebe a ""J1""",,
+E não recebe a ""J1""",,,,,
